@@ -69,6 +69,13 @@ The complete mechanical assembly is available in STEP format for viewing in comp
 
 - [Download STEP model](cad/gantry_welding_robot.stp)
 
+## Technical Documentation
+
+The assembly drawing provides an overview of the mechanical
+construction and arrangement of the robot components.
+
+- [Assembly drawing (PDF)](documentation/assembly-drawing.pdf)
+
 
 ## My Contribution
 
