@@ -5,6 +5,10 @@ A mechanical design of a three-axis gantry welding robot developed as an individ
 
 The project focuses on mechanical construction, 3D CAD modelling, component selection and linear motion systems.
 
+<p align="center">
+  <img src="images/robot-render.png" width="850" alt="Gantry welding robot render">
+</p>
+
 ## Project Objectives
 
 - Development of a gantry robot concept for welding applications
@@ -19,8 +23,8 @@ The robot was designed using Autodesk Inventor.
 
 The mechanical assembly includes:
 
-- Supporting frame and gantry structure
-- X, Y and Z linear motion systems
+- Aluminium structural profiles
+- Supporting plates and gantry structure
 - Linear guides and carriages
 - Lead screw drive systems
 - Stepper motors
@@ -29,9 +33,33 @@ The mechanical assembly includes:
 
 ## Drive System
 
-The robot uses three linear motion axes designed to enable positioning of the welding torch within the working area.
+The robot features three linear motion axes designed to enable positioning of the welding tool within the working area.
 
-The drive system design includes the selection and integration of motors, lead screws, bearings, couplings and linear guides.
+Each axis integrates a stepper motor, shaft coupling, screw drive and linear guidance system.
+
+### X-Axis
+
+The X-axis enables longitudinal movement of the gantry structure.
+
+<p align="center">
+  <img src="images/x-axis-drive.png" width="850" alt="X-axis drive system">
+</p>
+
+### Y-Axis
+
+The Y-axis enables horizontal movement of the tool assembly along the gantry.
+
+<p align="center">
+  <img src="images/y-axis-drive.png" width="850" alt="Y-axis drive system">
+</p>
+
+### Z-Axis
+
+The Z-axis enables vertical positioning of the welding tool relative to the working surface.
+
+<p align="center">
+  <img src="images/z-axis-drive.png" width="300" alt="Z-axis drive system">
+</p>
 
 ## My Contribution
 
@@ -40,14 +68,17 @@ This project was completed individually.
 My responsibilities included:
 
 - Development of the robot concept
-- Mechanical structure design
+- Design of the supporting mechanical structure
 - 3D part modelling in Autodesk Inventor
-- Complete CAD assembly development
+- Development of the complete CAD assembly
 - Design of X, Y and Z axis drive systems
-- Selection of motors and mechanical components
+- Selection of stepper motors
+- Selection of linear guides, bearings and shaft couplings
+- Selection of lead screws
 - Integration of standard and supplier-provided CAD components
 - Preparation of technical drawings
 - Preparation of project documentation and presentation
+- Rendering and visualization of the final assembly
 
 ## Project Results
 
@@ -58,6 +89,7 @@ The project represents a mechanical design concept and was not manufactured as a
 ## Technologies
 
 - Autodesk Inventor
+- Inventor Studio
 - 3D CAD Modelling
 - Mechanical Design
 - Assembly Design
@@ -75,4 +107,3 @@ The project represents a mechanical design concept and was not manufactured as a
 | Year | 2026 |
 | Project type | Individual project |
 | Status | Completed CAD design |
-
