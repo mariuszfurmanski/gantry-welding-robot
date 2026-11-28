@@ -31,6 +31,8 @@ The mechanical assembly includes:
 - Bearings and shaft couplings
 - Welding torch mounting assembly
 
+
+
 ## Drive System
 
 The robot features three linear motion axes designed to enable positioning of the welding tool within the working area.
@@ -42,7 +44,7 @@ Each axis integrates a stepper motor, shaft coupling, screw drive and linear gui
 The X-axis enables longitudinal movement of the gantry structure.
 
 <p align="center">
-  <img src="images/x-axis-drive.png" width="850" alt="X-axis drive system">
+  <img src="images/x-axis-drive.png" width="750" alt="X-axis drive system">
 </p>
 
 ### Y-Axis
@@ -50,7 +52,7 @@ The X-axis enables longitudinal movement of the gantry structure.
 The Y-axis enables horizontal movement of the tool assembly along the gantry.
 
 <p align="center">
-  <img src="images/y-axis-drive.png" width="850" alt="Y-axis drive system">
+  <img src="images/z-axis-drive.png" width="750" alt="Y-axis drive system">
 </p>
 
 ### Z-Axis
@@ -58,8 +60,9 @@ The Y-axis enables horizontal movement of the tool assembly along the gantry.
 The Z-axis enables vertical positioning of the welding tool relative to the working surface.
 
 <p align="center">
-  <img src="images/z-axis-drive.png" width="300" alt="Z-axis drive system">
+  <img src="images/y-axis-drive.png" width="180" alt="Z-axis drive system">
 </p>
+
 
 ## My Contribution
 
