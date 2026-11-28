@@ -123,3 +123,22 @@ The project represents a mechanical design concept and was not manufactured as a
 | Year | 2026 |
 | Project type | Individual project |
 | Status | Completed CAD design |
+
+
+## Third-Party Components and Credits
+
+The mechanical concept, custom parts and complete CAD
+assembly were developed independently.
+
+The design incorporates standard components and
+manufacturer-provided CAD models, including:
+
+- SKF – bearings
+- HIWIN – linear guideways
+- KTR Systems – ROTEX shaft couplings
+
+All third-party components remain the intellectual
+property of their respective rights holders.
+
+This project was developed for educational purposes
+and is presented as part of an engineering portfolio.
