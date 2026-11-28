@@ -67,7 +67,7 @@ The Z-axis enables vertical positioning of the welding tool relative to the work
 
 The complete mechanical assembly is available in STEP format for viewing in compatible CAD software.
 
-- [Download STEP model](cad/gantry_welding_robot.step)
+- [Download STEP model](cad/gantry_welding_robot.stp)
 
 
 ## My Contribution
