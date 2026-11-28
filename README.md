@@ -6,7 +6,7 @@ A mechanical design of a three-axis gantry welding robot developed as an individ
 The project focuses on mechanical construction, 3D CAD modelling, component selection and linear motion systems.
 
 <p align="center">
-  <img src="images/robot-render.png" width="850" alt="Gantry welding robot render">
+  <img src="images/robot_render.png" width="850" alt="Gantry welding robot render">
 </p>
 
 ## Project Objectives
